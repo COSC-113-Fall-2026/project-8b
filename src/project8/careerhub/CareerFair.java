@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.util.Arrays;
 
 public class CareerFair extends CareerEvent {
-    private int[] employerIds;   // employers attending the fair
+    private int[] employerIds;   
 
     public CareerFair(int id, String title, LocalDate date, String time, String location,
                       int capacity, String status, String description, int[] employerIds) {
@@ -22,7 +22,6 @@ public class CareerFair extends CareerEvent {
         return "Employers  : " + employerIds.length + " attending";
     }
 
-    // events.txt line for a fair: FAIR|...common fields...|employerId,employerId
     @Override
     public String toFileString() {
         String ids = "";
