@@ -29,7 +29,7 @@ public class AdminMenu extends Menu {
         switch (choice) {
             case 1:
                 System.out.printf("%-5s %-20s %-12s %s%n", "ID", "Name", "Role", "Email");
-                // users is an array of Person, but each one prints its own role (polymorphism)
+                
                 for (Person p : system.getUsers()) {
                     System.out.println(p);
                 }
