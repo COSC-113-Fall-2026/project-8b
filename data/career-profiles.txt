@@ -1,0 +1,6 @@
+# id|username|password|name|email|major|gpa|graduationDate|skills|interests|resume
+1001|alice|student123|Alice Nguyen|alice.nguyen@university.edu|Computer Science|3.72|2027-05-15|Java,Python,SQL,Git|Software Engineering,Cloud Computing|Junior CS student. TA for Data Structures. Built a Java REST API for a campus ride-share project.
+1002|bob|student123|Bob Martinez|bob.martinez@university.edu|Data Science|3.41|2028-05-15|Python,R,SQL,Machine Learning|Data Science,Analytics|Sophomore. Predicted dining hall demand using Python and scikit-learn.
+1003|chloe|student123|Chloe Kim|chloe.kim@university.edu|Information Systems|3.15|2027-12-15|JavaScript,React,HTML,CSS|Web Development,UX Design|Built websites for two student clubs. Part-time help desk assistant.
+1004|david|student123|David Osei|david.osei@university.edu||0.0||||
+1005|emma|student123|Emma Johnson|emma.johnson@university.edu|Mechanical Engineering|3.55|2027-05-15|CAD,MATLAB,SolidWorks|Product Design,Manufacturing|Formula SAE team, suspension design lead.

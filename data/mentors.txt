@@ -1,0 +1,5 @@
+# id|username|password|name|email|company|jobTitle|years|experience|expertise|careerAreas|maxMentees|alumni
+2001|priya|mentor123|Priya Patel|priya.patel@northwind.example|Northwind Systems|Senior Software Engineer|11|Senior Software Engineer at Northwind (2019-now); Software Engineer at Fabrikam Payments (2014-2019)|Java,AWS,SQL,Kubernetes|Software Engineering,Cloud Computing|3|true
+2002|james|mentor123|James Okafor|james.okafor@bluefin.example|Bluefin Analytics|Lead Data Scientist|8|Lead Data Scientist at Bluefin (2020-now); Data Analyst at Tailspin Retail (2017-2020)|Python,Machine Learning,SQL,Statistics|Data Science,Artificial Intelligence|3|false
+2003|sofia|mentor123|Sofia Rossi|sofia.rossi@brightleaf.example|Brightleaf Studio|UX Engineering Lead|9|UX Engineering Lead at Brightleaf (2021-now); Front-end Developer at Contoso Media (2016-2021)|JavaScript,React,CSS,Figma|Web Development,UX Design|2|true
+2004|marcus|mentor123|Marcus Hill|marcus.hill@apexmotors.example|Apex Motors|Design Engineer|6|Design Engineer at Apex Motors (2019-now)|CAD,SolidWorks,MATLAB|Product Design,Manufacturing|2|true

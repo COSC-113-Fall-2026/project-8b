@@ -1,0 +1,4 @@
+# id|studentId|mentorId|programId|date|message|status|response
+1|1001|2001|1|2026-10-20|I want help preparing for backend internship interviews|Accepted|Happy to help, Alice!
+2|1005|2001|0|2026-11-12|Looking for advice on engineering careers|Declined|This is outside my area - Marcus Hill at Apex Motors would be a better fit.
+3|1002|2002|1|2026-12-03|Advice on getting into data science and building a portfolio|Pending|

@@ -1,0 +1,3 @@
+# role|id|username|password|name|email|department
+ADMIN|1|admin|admin123|Morgan Lee|admin@university.edu|
+COORDINATOR|2|coordinator|career123|Dana Whitfield|careers@university.edu|Career Services

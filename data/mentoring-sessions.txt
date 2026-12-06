@@ -1,0 +1,4 @@
+# id|assignmentId|date|time|minutes|topic|status|notes
+1|1|2026-11-05|18:00|45|Resume review and internship search plan|Completed|Tightened project bullet points. Alice will apply to 5 internships.
+2|1|2026-11-26|18:00|60|Mock technical interview|Completed|Practiced two array problems. Next time work on explaining time complexity.
+3|1|2027-01-14|18:00|60|Preparing for the MITRE interview|Scheduled|

@@ -1,0 +1,7 @@
+# FAIR|id|title|date|time|location|capacity|status|description|employerIds
+# WORKSHOP|id|title|date|time|location|capacity|status|description|presenter|topic
+FAIR|1|Fall Tech Career Fair|2026-11-15|10:00|Student Center Ballroom|150|Completed|Meet technology employers hiring interns and new graduates|1,2,3,6
+WORKSHOP|2|Resume Lab: Tech Resumes|2027-02-10|14:00|Library Room 3B|3|Scheduled|Small-group resume review with Career Services. Bring a printed copy.|Dana Whitfield|Resume writing
+WORKSHOP|3|Cracking the Technical Interview|2027-02-24|17:00|Engineering Hall 101|25|Scheduled|Practice coding problems and learn how to explain your thinking|Priya Patel|Technical interviews
+WORKSHOP|4|LinkedIn and Networking Basics|2027-03-03|12:00|Online (Zoom)|40|Scheduled|Set up a strong LinkedIn profile and practice your elevator pitch|Dana Whitfield|Networking
+FAIR|5|Spring All-Majors Career Fair|2027-03-18|10:00|Recreation Center|300|Scheduled|Internships and full-time jobs in every industry|1,2,3,4,5,6,7,8,9

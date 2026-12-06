@@ -1,0 +1,8 @@
+# id|eventId|studentId|dateRegistered|status
+1|1|1001|2026-11-01|Attended
+2|1|1002|2026-11-03|Attended
+3|1|1003|2026-11-05|No-show
+4|2|1001|2026-12-01|Registered
+5|2|1002|2026-12-02|Registered
+6|3|1001|2026-12-02|Registered
+7|5|1005|2026-12-03|Cancelled

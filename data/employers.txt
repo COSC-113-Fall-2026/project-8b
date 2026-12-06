@@ -1,0 +1,10 @@
+# id|name|industry|location|contactName|contactEmail
+1|MITRE|Federally Funded R&D|McLean, VA|College Recruiting|collegerecruiting@mitre.org
+2|GDIT|Government IT Services|Falls Church, VA|Campus Recruiting|gdit.com/careers
+3|CISA|Federal Government|Arlington, VA|Student Careers|studentcareers@cisa.dhs.gov
+4|Dept. of Homeland Security|Federal Government|Washington, DC|Student and Entry Level Programs|dhs.gov/homeland-security-careers
+5|Air Force Research Lab|Defense Research|Wright-Patterson AFB, OH|AFRL Scholars Program (USRA)|AFRL-Scholars@usra.edu
+6|AT&T|Telecommunications|Dallas, TX|Technology Development Program|att.jobs/tdp
+7|CrowdStrike, Inc.|Cybersecurity|Austin, TX|University Recruiting|crowdstrike.com/careers
+8|The Nuclear Company|Nuclear Energy|Washington, DC|Talent Team|thenuclearcompany.com/careers
+9|Amazon|Technology / E-commerce|Seattle, WA|University Recruiting|amazon.jobs
