@@ -1,0 +1,5 @@
+# id|studentId|opportunityId|dateApplied|status|history
+1|1001|1|2026-11-10|Interview|Submitted 2026-11-10;Under Review 2026-11-18;Interview 2026-12-01
+2|1002|10|2026-11-20|Submitted|Submitted 2026-11-20
+3|1003|3|2026-11-25|Under Review|Submitted 2026-11-25;Under Review 2026-12-02
+4|1005|13|2026-11-15|Under Review|Submitted 2026-11-15;Under Review 2026-11-30
