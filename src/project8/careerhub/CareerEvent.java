@@ -2,10 +2,6 @@ package project8;
 
 import java.time.LocalDate;
 
-/**
- * A career development activity students can register for.
- * CareerFair and Workshop extend this class.
- */
 public abstract class CareerEvent {
     public static final String SCHEDULED = "Scheduled";
     public static final String COMPLETED = "Completed";
@@ -45,7 +41,6 @@ public abstract class CareerEvent {
         return id + "|" + title + "|" + date + "|" + time + "|" + location + "|" + capacity + "|" + status + "|" + description;
     }
 
-    // students can only register for scheduled events that haven't happened yet
     public boolean isOpenForRegistration() {
         return status.equals(SCHEDULED) && date.isAfter(LocalDate.now());
     }
