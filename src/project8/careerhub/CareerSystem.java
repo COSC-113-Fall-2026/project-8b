@@ -3,10 +3,6 @@ package project8;
 import java.time.LocalDate;
 import java.util.Arrays;
 
-/**
- * Holds all the records in arrays of objects and contains the business rules.
- * The menus call these methods; FileManager fills the arrays at startup and saves them.
- */
 public class CareerSystem {
     private Person[] users = new Person[10];
     private int userCount = 0;
@@ -37,7 +33,7 @@ public class CareerSystem {
 
     public void loadData() {
         fileManager.loadAll(this);
-        // without any users nobody could log in, so make a default admin
+        
         if (userCount == 0) {
             users[userCount++] = new Admin(1, "Default Admin", "admin@university.edu", "admin", "admin123");
             System.out.println("No user accounts found. Created default admin (username: admin, password: admin123).");
@@ -49,12 +45,12 @@ public class CareerSystem {
         return fileManager.saveAll(this);
     }
 
-    // doubles the size of an array when it is full
+    
     private static <T> T[] grow(T[] array) {
         return Arrays.copyOf(array, array.length * 2);
     }
 
-    // ===================== adding records (used by loading and by the menus) =====================
+    
 
     public void addUser(Person p) throws CareerException {
         if (findUser(p.getId()) != null) {
@@ -157,9 +153,7 @@ public class CareerSystem {
         sessions[sessionCount++] = s;
     }
 
-    // ===================== finding records =====================
-
-    // overloaded: find by ID...
+    
     public Person findUser(int id) {
         for (int i = 0; i < userCount; i++) {
             if (users[i].getId() == id) return users[i];
@@ -167,7 +161,6 @@ public class CareerSystem {
         return null;
     }
 
-    // ...or by username (not case sensitive)
     public Person findUser(String username) {
         for (int i = 0; i < userCount; i++) {
             if (users[i].getUsername().equalsIgnoreCase(username)) return users[i];
@@ -220,7 +213,6 @@ public class CareerSystem {
         return null;
     }
 
-    // the student's current (not cancelled) registration for an event, or null
     public EventRegistration findRegistration(int eventId, int studentId) {
         for (int i = 0; i < registrationCount; i++) {
             EventRegistration r = registrations[i];
@@ -267,7 +259,6 @@ public class CareerSystem {
         return p == null ? "Unknown" : p.getName();
     }
 
-    // ===================== accounts =====================
 
     public Person login(String username, String password) {
         Person p = findUser(username);
@@ -323,7 +314,6 @@ public class CareerSystem {
         if (password.length() < 6) throw new CareerException("Password must be at least 6 characters.");
     }
 
-    // students get IDs from 1001, mentors from 2001
     private int nextUserId(String role, int firstId) {
         int next = firstId;
         for (int i = 0; i < userCount; i++) {
@@ -332,7 +322,6 @@ public class CareerSystem {
         return next;
     }
 
-    // admins and coordinators share IDs 1-999
     private int nextStaffId() {
         int next = 1;
         for (int i = 0; i < userCount; i++) {
@@ -343,7 +332,6 @@ public class CareerSystem {
         return next;
     }
 
-    // ===================== next IDs for new records =====================
 
     public int nextEmployerId() {
         int next = 1;
@@ -399,9 +387,6 @@ public class CareerSystem {
         return next;
     }
 
-    // ===================== internships and jobs =====================
-
-    // overloaded search methods - the shorter ones just fill in "any" for the missing filters
     public Opportunity[] searchOpportunities(String keyword) {
         return searchOpportunities(keyword, "", "");
     }
@@ -462,7 +447,6 @@ public class CareerSystem {
         if (a.getStatus().equals(newStatus)) throw new CareerException("The application is already " + newStatus + ".");
         a.changeStatus(newStatus);
 
-        // when all openings have been accepted the posting is marked as filled
         if (newStatus.equals(Application.ACCEPTED)) {
             Opportunity o = findOpportunity(a.getOpportunityId());
             int accepted = 0;
@@ -493,9 +477,6 @@ public class CareerSystem {
         return Arrays.copyOf(result, n);
     }
 
-    // ===================== career events =====================
-
-    // number of seats taken (cancelled registrations don't count)
     public int countRegistrations(int eventId) {
         int count = 0;
         for (int i = 0; i < registrationCount; i++) {
@@ -509,11 +490,10 @@ public class CareerSystem {
         if (e == null) throw new CareerException("No event with ID " + eventId);
         if (!e.isOpenForRegistration()) throw new CareerException("Registration is closed for this event.");
 
-        // rule: no duplicate registrations
         if (findRegistration(eventId, s.getId()) != null) {
             throw new CareerException("You are already registered for \"" + e.getTitle() + "\".");
         }
-        // rule: capacity limit
+    
         if (countRegistrations(eventId) >= e.getCapacity()) {
             throw new CareerException("Sorry, \"" + e.getTitle() + "\" is full (capacity " + e.getCapacity() + ").");
         }
@@ -546,7 +526,7 @@ public class CareerSystem {
         if (!e.getStatus().equals(CareerEvent.SCHEDULED)) throw new CareerException("Event is already " + e.getStatus());
         if (e.getDate().isAfter(LocalDate.now())) throw new CareerException("The event hasn't happened yet.");
         e.setStatus(CareerEvent.COMPLETED);
-        // anyone still just "Registered" didn't have attendance taken, so count them as no-shows
+        
         for (int i = 0; i < registrationCount; i++) {
             EventRegistration r = registrations[i];
             if (r.getEventId() == eventId && r.getStatus().equals(EventRegistration.REGISTERED)) {
